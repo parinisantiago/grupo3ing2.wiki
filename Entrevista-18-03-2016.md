@@ -31,10 +31,13 @@ Si un usuario bardea, quieren que se elimine o solamente se le prohibe el acceso
 Tienen sistema de puntuacion o reseña para los couch? 
 No, nos gustaria que una vez finalizado el tiempo de estadia, tanto el couch como el inquilino puedan puntuar a la otra parte ademas de poder escribir comentarios sobre ellos. LA puntuacion seria de 1 a 5
 
-C
+De que forman se contactaban los visitantes del blog?
 
-Que otra funcionalidad extra tiene pensada?
+A una pagina dedicada a ofrecer informacion de contacto y por ahira queremos que siga siendo asi.
 
 
+Que otra funcionalidad extra tiene pensada por ejemplo: compartir fotos entre usuarios?
+
+   No por ahora solo queremos que se pueda ofrecer y reservar couch y puntuarlos.
 
 
