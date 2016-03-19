@@ -1,7 +1,7 @@
 image::http://i.imgur.com/On2Jc2f.png[]
 
 ///////////////Entrevistas///////////////
-{{{<h1> Prueba </h1>}}}
+{{{<?php  echo "prueba"; ?>}}}
 Entrevista 18/03/2016
 
 ///////////////Resumen Diario de Trabajo///////////////
