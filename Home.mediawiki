@@ -15,5 +15,5 @@ Entrevista 18/03/2016
 * Creamos el logo y nombre del grupo.
 
 19/03/2016
-* Nos juntamos via Skype.
+* Nos juntamos via Skype para coordinar las preguntas a realizar durante la segunda entrevista.
 * Se trabajo usando Google Drive, realizando el documento de la primer entrevista y comenzando a trabajar en el SRS.
