@@ -1,4 +1,4 @@
-image::http://i.imgur.com/On2Jc2f.png
+(http://i.imgur.com/On2Jc2f.png)
 
 
 ##Entrevistas
