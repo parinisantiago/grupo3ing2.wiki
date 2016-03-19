@@ -1,5 +1,5 @@
-(http://i.imgur.com/On2Jc2f.png)
-![alt text](http://i.imgur.com/On2Jc2f.png "Logo Title Text 1")
+
+![alt text](http://i.imgur.com/On2Jc2f.png "G3")
 
 ##Entrevistas
 
