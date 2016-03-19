@@ -3,7 +3,7 @@
 
 ##Entrevistas
 
-*[Entrevista 18/03/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-18-03-2016)
+* [Entrevista 18/03/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-18-03-2016)
 
 ##Resumen Diario de Trabajo
 
