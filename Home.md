@@ -1,11 +1,11 @@
 image::http://i.imgur.com/On2Jc2f.png[]
 
 
-#Entrevistas
+##Entrevistas
 
 Entrevista 18/03/2016
 
-Resumen Diario de Trabajo
+##Resumen Diario de Trabajo
 
 18/03/2016.
 * Se realizo el primer encuenro con el cliente y la primera entrevista ().
