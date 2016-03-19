@@ -21,3 +21,4 @@
 * Nos juntamos via Skype.
 * Se trabajo usando Google Drive, realizando el documento de la primer entrevista y comenzando a trabajar en el SRS.
 * Coordinamos las preguntar a realizar durante la segunda entrevista.
+* Le dimos un poco de estilo a la wiki de git.
