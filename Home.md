@@ -7,7 +7,8 @@ Entrevista 18/03/2016
 
 ##Resumen Diario de Trabajo
 
-18/03/2016.
+###18/03/2016
+
 * Se realizo el primer encuenro con el cliente y la primera entrevista ().
 * Se detallo aspecto basicos de la forma de trabajo durante la cursada.
 * Creamos las cuentas de los integrantes del grupos en github, pivotaltracker y slack.
@@ -15,7 +16,8 @@ Entrevista 18/03/2016
 * Estamos creando la wiki de github.
 * Creamos el logo y nombre del grupo.
 
-19/03/2016
+###19/03/2016
+
 * Nos juntamos via Skype.
 * Se trabajo usando Google Drive, realizando el documento de la primer entrevista y comenzando a trabajar en el SRS.
-* Coordinamos las preguntar a realizar durante la segunda entrevista
+* Coordinamos las preguntar a realizar durante la segunda entrevista.
