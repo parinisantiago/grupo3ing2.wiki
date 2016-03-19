@@ -1,11 +1,11 @@
-## 1.Cuál era la función del blog? 
+##1.Cuál era la función del blog? 
 El blog era bastante simple, lo único que hacía era publicitar hospedajes, donde los visitantes podían contactarse con nosotros, teníamos alrededor de 144 visitas diarias y gran cantidad de ellas se contactaban con nosotros, por lo que no dábamos a basto y decidimos automatizarlo para no tener que estar pendientes constantemente de subir nuevos publicados. 
 Los hospedajes se llaman couch, a partir de ahora hospedaje = couch. 
 
-## 2.Cómo era link del blog?
+##2.Cómo era link del blog?
 El blog era couchinn.tumblr.com.
 
-## 3.De qué manera publicaban los hospedajes? 
+##3.De qué manera publicaban los hospedajes? 
 Los dueños de los couch  nos enviaban un mail con los datos del couch a publicar. Queremos un sistema de registro tanto como para los que ofrecen couch como para los que quieren viajar.
 
 ##4.Piensan monetizar el servicio?
