@@ -3,7 +3,7 @@ image::http://i.imgur.com/On2Jc2f.png[asd]
 ///////////////Entrevistas///////////////
 Entrevista 18/03/2016
 
-///////////////Resumen Diario de Trabajo///////////////   
+<h1>///////////////Resumen Diario de Trabajo/////////////// </h1>  
 18/03/2016
 * Se realizo el primer encuenro con el cliente y la primera entrevista ().
 * Se detallo aspecto basicos de la forma de trabajo durante la cursada.
