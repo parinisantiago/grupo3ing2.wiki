@@ -1,18 +1,16 @@
 image::http://i.im
 
-----
+
 
 gur.com/On2Jc2f.png[]
 
 
-----
 
-
-                                         Entrevistas
+                                        #Entrevistas
 
 Entrevista 18/03/2016
 
-----
+
 
 
 
