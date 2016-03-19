@@ -11,3 +11,7 @@ Entrevista 18/03/2016
 * Creamos el repositorio de github.
 * Estamos creando la wiki de github.
 * Creamos el logo y nombre del grupo.
+
+19/03/2016
+* Nos juntamos via Skype.
+* Se trabajo usando Google Drive, realizando el documento de la primer entrevista y comenzando a trabajar en el SRS.
