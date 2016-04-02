@@ -4,6 +4,7 @@
 ##Entrevistas
 
 * [Entrevista 18/03/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-18-03-2016)
+* [Entrevista 01/04/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-01-04-2016)
 
 ##Resumen Diario de Trabajo
 
@@ -22,3 +23,17 @@
 * Se trabajo usando Google Drive, realizando el documento de la primer entrevista y comenzando a trabajar en el SRS.
 * Coordinamos las preguntar a realizar durante la segunda entrevista.
 * Le dimos un poco de estilo a la wiki de git.
+
+###01/04/2016
+
+* Se realizo el segundo encuentro con el cliente.
+* Se le cuestiono sobre temas referidos a la estructura y la organización actual del emprendimiento.
+* Se pregunto sobre el diseño de la pagina principal, dando la opción a que dibuje lo que tenia en mente. El cliente nos dio la libertad a los desarrolladores para que elijamos un diseño apropiado, respetando el logo y los colores del mismo. Si quiere al menos, un menú dividido en secciones al tope de la pagina.
+* A la salida de la reunión, nos juntamos a realizar una entrevista extra para enviarle al cliente por mail.
+
+###02/04/2016
+
+* Nos juntamos via Skype.
+* Se trabajo usando Google Drive, terminando la tercer entrevista comenzada el día anterior.
+* También se creo un cuestionario a ser enviados a los usuarios del blog actual.
+* Se mandaron ambas al cliente.
