@@ -6,7 +6,7 @@ Ninguna, solo somos nosotros dos. No somos ni una empresa.
 
 ##3. Que conocimientos técnicos poseen, por ejemplo en el manejo de word, excel? 
 Ninguno, yo solo me conecto a internet. El blog lo hizo un amigo, mi compañera tiene mas conocimiento.
-Amiga: Si, excel mas que nada.
+Rocio: Si, excel mas que nada.
 ##4. Y algún conocimiento avanzado sobre informática, por ejemplo base de datos o servidores?
 No, ninguno.
 ##5. Planea incorporar más empleados en el futuro? 
@@ -21,6 +21,6 @@ No.
 No no se nada de paginas principales, si queremos que se respete el logo y que el diseño tenga los colores que tenía en el blog. 
 #10. Les gustaría que su pagina tenga alguna funcionalidad de una pagina que ustedes visiten o les guste mucho?
 No, no se nada de paginas.
-amiga: Nos gustaría que tenga un menú dividido en secciones.
+Rocio: Nos gustaría que tenga un menú dividido en secciones.
 ##11. Están pensando en alguna funcionalidad extra que se agregaría a futuro?
 Si, puede ser opciones de promociones o descuentos de los dueños de los couchs para con los viajeros.
