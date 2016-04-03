@@ -43,5 +43,3 @@
 
 * Nos juntamos vía Skype.
 * Se trabajó a través de Google Drive avanzo en la realización del documento SRS.
-
-* Se mandaron ambas al cliente.
