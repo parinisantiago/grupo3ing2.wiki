@@ -42,4 +42,4 @@
 ###03/04/2016
 
 * Nos juntamos vía Skype.
-* Se trabajó a través de Google Drive avanzo en la realización del documento SRS.
+* Se trabajó a través de Google Drive avanzando en la realización del documento SRS.
