@@ -38,3 +38,10 @@
 * Se trabajo usando Google Drive, terminando la tercer entrevista comenzada el día anterior.
 * También se creo un cuestionario a ser enviados a los usuarios del blog actual.
 * Se mandaron ambas al cliente.
+
+###03/04/2016
+
+* Nos juntamos vía Skype.
+* Se trabajó a través de Google Drive avanzo en la realización del documento SRS.
+
+* Se mandaron ambas al cliente.
