@@ -48,3 +48,5 @@
 ###04/04/2016
 
 * Recibimos la respuesta a la entrevista Nº 3 por parte del cliente a través de mensajeria.
+* Nos juntamos vía Skype.
+* Se trabajó a través de Google Drive avanzando en la realización de los documentos de las Entrevistas.
