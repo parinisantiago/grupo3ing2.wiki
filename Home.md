@@ -44,3 +44,7 @@
 
 * Nos juntamos vía Skype.
 * Se trabajó a través de Google Drive avanzando en la realización del documento SRS.
+
+###04/04/2016
+
+* Recibimos la respuesta a la entrevista Nº 3 por parte del cliente a través de mensajeria.
