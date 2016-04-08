@@ -1,12 +1,14 @@
 
-##¿Cuántos años tienes? ___30_
+##¿Cuántos años tienes?
+30
 ##¿Sexo?
-###Masculino.
+****Masculino.
 Femenino.
-##¿En qué país vives? ____Argentina_______________________________
+##¿En qué país vives?
+Argentina
 ##¿Qué idioma conoces? Puedes elegir más de una opción.
-###Español.
-###Inglés.
+****Español.
+****Inglés.
 Francés.
 Italiano.
 Alemán.
@@ -14,50 +16,36 @@ Otros:_________________________________________
 ¿Que conexión a internet tienes?
 Menos de 1 MB.
 1 MB.
-##3 MB.
+****3 MB.
 6+ MB.
 ¿Desde qué positivo utiliza habitualmente el blog?
-###PC.
+****PC.
 Tablet.
 Móvil.
 Smart TV.
 ¿Cuál es la funcionalidad que más te gusta del blog?
-__Ver los couchs__________________________________________________
-____________________________________________________
-____________________________________________________
-____________________________________________________
+Ver los couchs.
 ¿Cuál es la funcionalidad que menos te gusta del blog?
-__________no poder reservar ni publicar__________________________________________
-____________________________________________________
-____________________________________________________
-____________________________________________________
+no poder reservar ni publicar
 ¿Cuál es la funcionalidad que más te gustaría que tenga la nueva página?
-_____poder reservar y publicar_______________________________________________
-____________________________________________________
-____________________________________________________
-____________________________________________________
-
+poder reservar y publicar
 ¿Te interesaría poder compartir los couch publicados con amigos de redes sociales?
-###Sí.
+****Sí.
 No.
 Me da lo mismo.
 ¿Te interesaría recibir semanalmente información de nuevos couch publicados en tu mail?
 Sí.
-###No.
+****No.
 Me da lo mismo.
 Cuando usted busca hospedaje, ¿Que otras páginas visita además de esta?
-______https://es.airbnb.com/______________________________________________
-____________________________________________________
-____________________________________________________
-____________________________________________________
-
+https://es.airbnb.com/
 ¿Qué medio de pago utilizas habitualmente a través de internet?
-###Tarjeta de crédito.
+****Tarjeta de crédito.
 Servicio transferencia de dinero online (PayPal, Neteller, etc).
 Bitcoin.
 Otros:_________________________________________
 No realizo compras por internet.
 ¿Estarías dispuesto a pagar una tarifa Premium para conseguir funcionalidades extra?
-###Sí, creo que si alguien paga debería tener funcionalidades extra.
+****Sí, creo que si alguien paga debería tener funcionalidades extra.
 No, creo que todos deberían tener las mismas funcionalidades.
 Me da lo mismo, mientras las funcionalidades básicas sean gratis.
