@@ -2,8 +2,8 @@
 ##¿Cuántos años tienes?
 30
 ##¿Sexo?
--****Masculino.
--Femenino.
+- ****Masculino.
+- Femenino.
 ##¿En qué país vives?
 Argentina
 ##¿Qué idioma conoces? Puedes elegir más de una opción.
