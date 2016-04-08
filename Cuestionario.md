@@ -3,7 +3,7 @@
 30
 
 ##¿Sexo?
-**** - Masculino.
+ - **** Masculino.
 - Femenino.
 
 ##¿En qué país vives?
