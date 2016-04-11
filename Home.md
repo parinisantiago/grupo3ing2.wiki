@@ -59,3 +59,8 @@
 
 * Nos juntamos vía Skype.
 * Se trabajó a través de Google Drive avanzando en la realización del SRS, en especial completando las Historias de Usuario.
+
+###11/04/2016
+
+* Nos juntamos vía Skype.
+* Se trabajó a través de Google Drive realizando un resumen de los datos necesarios para realizar el Modelo de la BDD y también organizando la Pila de producto.
