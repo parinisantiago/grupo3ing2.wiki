@@ -64,3 +64,7 @@
 
 * Nos juntamos vía Skype.
 * Se trabajó a través de Google Drive realizando un resumen de los datos necesarios para realizar el Modelo de la BDD y también organizando la Pila de producto.
+
+###13/04/2016
+
+* Nos juntamos para corregir los errores que teníamos en los documentos srs y entrevistas.
