@@ -68,3 +68,8 @@
 ###13/04/2016
 
 * Nos juntamos para corregir los errores que teníamos en los documentos srs y entrevistas.
+
+###14/04/2016
+
+* Nos juntamos vía Skype.
+* Se trabajó a través de Google Drive realizando las nuevas Historias de Usuarios pedidas.
