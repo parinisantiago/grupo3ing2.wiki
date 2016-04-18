@@ -24,3 +24,5 @@ No, no se nada de paginas.
 Rocio: Nos gustaría que tenga un menú dividido en secciones.
 ##11. Están pensando en alguna funcionalidad extra que se agregaría a futuro?
 Si, puede ser opciones de promociones o descuentos de los dueños de los couchs para con los viajeros.
+
+[Ver PDF](https: github.com parinisantiago grupo3ing2 blob master documentos E2.pdf)
