@@ -62,3 +62,6 @@ https://es.airbnb.com/
 - **Sí, creo que si alguien paga debería tener funcionalidades extra**.
 - No, creo que todos deberían tener las mismas funcionalidades.
 - Me da lo mismo, mientras las funcionalidades básicas sean gratis.
+
+
+[Ver PDF](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/C1.pdf)
