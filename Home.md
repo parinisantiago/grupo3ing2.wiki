@@ -1,7 +1,7 @@
 
 ![alt text](http://i.imgur.com/On2Jc2f.png "G3")
 
-****[SRS](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/****ISII-Std830-SRS.pdf)
+**** [SRS](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/ISII-Std830-SRS.pdf)
 
 ##Entrevistas
 
