@@ -42,3 +42,6 @@ Si, si sos administrador.
 
 ##15.¿Los usuarios tendrán un perfil de usuario donde se podrá ver información detallada de los mismo? En caso de que si, ¿que información desea que se vea?
 Si, que se muestre toda la información de ese usuario y pueda ser modificada. También tendría que poder ver mis reservas y mis couchs.
+
+
+[Ver PDF](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/E3.pdf)
