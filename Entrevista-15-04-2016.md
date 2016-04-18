@@ -39,3 +39,4 @@ Emanuel: El Usuario ve tres listados:
 
        3.Las reservas que se hayan aceptado y finalizado propias a ese usuario.
 
+[Ver PDF](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/E4.pdf)
