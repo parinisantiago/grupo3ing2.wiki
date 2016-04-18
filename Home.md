@@ -10,7 +10,7 @@
 * [Entrevista 18/03/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-18-03-2016)
 * [Entrevista 01/04/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-01-04-2016)
 * [Entrevista 04/04/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-04-04-2016)
-* [Entrevista 15/04/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-18-03-2016)
+* [Entrevista 15/04/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Entrevista-15-04-2016)
 
 ##Cuestionarios
 
