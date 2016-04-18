@@ -27,15 +27,15 @@ Emanuel: No.
 ##9.Con respecto a las listas ¿Qué listas son las que puede ver el administrador y cuáles las que puede ver el usuario?
 Rocío: El administrado posee dos listados: 
 
-1.Listado de ganancias entre dos fechas, estas serían las ganancias obtenidas mediante los usuarios premium.
+       1.Listado de ganancias entre dos fechas, estas serían las ganancias obtenidas mediante los usuarios premium.
 
-2.Listado entre dos fechas de las reservas aceptadas y finalizadas, para que el administrador pueda ver que usuario se alojó en cada Couch.
+       2.Listado entre dos fechas de las reservas aceptadas y finalizadas, para que el administrador pueda ver que usuario se alojó en cada Couch.
 
 Emanuel: El Usuario ve tres listados:
 
-1.Listado de sus couchs.
+       1.Listado de sus couchs.
 
-2.Las reservas que posee y en qué estado se encuentra cada una.
+       2.Las reservas que posee y en qué estado se encuentra cada una.
 
-3.Las reservas que se hayan aceptado y finalizado propias a ese usuario.
+       3.Las reservas que se hayan aceptado y finalizado propias a ese usuario.
 
