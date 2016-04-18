@@ -31,3 +31,6 @@ Disponíamos de una página dedicada a ofrecer información de contacto y por ah
 
 ##11. Qué otra funcionalidad extra tiene pensada, por ejemplo: compartir fotos entre usuarios?
 No, por ahora solo queremos que se puedan ofrecer, reservar couch  y puntuarlos.
+
+
+[Ver PDF](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/E3.pdf)
