@@ -83,3 +83,9 @@
 
 * Se realizo una cuarta entrevista.
 * Se discutio sobre el modelo de datos y la pila de productos y como crearla usando Pivotal Tracker.
+
+###18/04/2016
+
+* Nos juntamos por Skype.
+* Usamos Google Drive para terminar el SRS para la re-entrega.
+* Terminamos de subir las HU al Pivotal Tracker.
