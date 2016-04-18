@@ -78,3 +78,8 @@
 
 * Nos juntamos vía Skype.
 * Se trabajó a través de Google Drive realizando las nuevas Historias de Usuarios pedidas.
+
+###15/04/2016
+
+* Se realizo una cuarta entrevista.
+* Se discutio sobre el modelo de datos y la pila de productos y como crearla usando Pivotal Tracker.
