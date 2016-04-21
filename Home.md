@@ -17,6 +17,10 @@
 
 * [Cuestionario 04/04/2016](https://github.com/parinisantiago/grupo3ing2/wiki/Cuestionario)
 
+##DER
+
+* [DER1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Dise%C3%B1o%20de%20datos.docx)
+
 ##Resumen Diario de Trabajo
 
 ###18/03/2016
