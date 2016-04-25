@@ -94,3 +94,8 @@
 * Nos juntamos por Skype.
 * Usamos Google Drive para terminar el SRS para la re-entrega.
 * Terminamos de subir las HU al Pivotal Tracker.
+
+###25/04/2016
+
+* Nos juntamos por Skype.
+* Usamos Google Drive para relizar parte del documento correspondiente al Plan de Gestión de Proyecto.
