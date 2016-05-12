@@ -104,3 +104,13 @@
 
 * Nos juntamos por Skype.
 * Usamos Google Drive para terminar con el documento correspondiente al Plan de Gestión de Proyecto y terminar los detalles para la re entrega de la Entrega 2.
+
+###11/05/2016
+
+* Nos juntamos por Skype.
+* Usamos Google Drive para trabajar sobre el documento de Riesgos para la entrega 4 y parte del documento de Diseño de Interfaces.
+
+###12/05/2016
+
+* Nos juntamos por Skype.
+* Usamos Google Drive para trabajar sobre el documento de Diseño de Interfaces.
