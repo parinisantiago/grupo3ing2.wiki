@@ -21,6 +21,14 @@
 
 * [DER 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Dise%C3%B1o%20de%20datos.pdf)
 
+##Riesgos
+
+* [Riesgos 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos.pdf)
+
+##Diseño de Interfaces
+
+* [Diseño de Interfaces 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Diseno%20de%20Interfaces.pdf)
+
 ##Resumen Diario de Trabajo
 
 ###18/03/2016
