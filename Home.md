@@ -1,6 +1,9 @@
 
 ![alt text](http://i.imgur.com/On2Jc2f.png "G3")
 
+##Scrum Master
+* Sprint 1: Costa Lucas Andres
+
 ##SRS
 
 * [SRS 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/ISII-Std830-SRS.pdf)
@@ -122,3 +125,8 @@
 
 * Nos juntamos por Skype.
 * Usamos Google Drive para trabajar sobre el documento de Diseño de Interfaces.
+
+###21/05/2016
+
+* Nos juntamos por Skype.
+* Terminamos de hacer el Planning Poker y dividimos las tareas a realizar cada uno.
