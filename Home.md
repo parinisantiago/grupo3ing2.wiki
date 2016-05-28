@@ -130,3 +130,8 @@
 
 * Nos juntamos por Skype.
 * Terminamos de hacer el Planning Poker y dividimos las tareas a realizar cada uno.
+
+###28/05/2016
+
+* Nos juntamos por Skype.
+* Terminamos de hacer las re entregas 3 y 4 usando Google Drive.
