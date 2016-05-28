@@ -6,7 +6,7 @@
 
 ##SRS
 
-* [SRS 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/ISII-Std830-SRS1.1.pdf)
+* [SRS](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/ISII-Std830-SRS1.1.pdf)
 
 ##Entrevistas
 
