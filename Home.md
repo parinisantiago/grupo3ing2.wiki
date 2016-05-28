@@ -22,13 +22,16 @@
 
 ##DER
 
-* [DER 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Dise%C3%B1o%20de%20datos.pdf)
-* [DER 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Dise%C3%B1o%20de%20datos%201.1.pdf)
+* [DER](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Dise%C3%B1o%20de%20datos.pdf)
+
+##Plan de Gestión de Proyecto
+
+* [PGP](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/PGP%201.1.pdf)
 
 ##Riesgos
 
 * [Riesgos 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos.pdf)
-* [Riesgos 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos 1.1.pdf)
+* [Riesgos 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos%201.1.pdf)
  
 ##Diseño de Interfaces
 
