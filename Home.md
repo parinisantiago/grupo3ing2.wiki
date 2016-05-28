@@ -23,14 +23,17 @@
 ##DER
 
 * [DER 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Dise%C3%B1o%20de%20datos.pdf)
+* [DER 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Dise%C3%B1o%20de%20datos%201.1.pdf)
 
 ##Riesgos
 
 * [Riesgos 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos.pdf)
-
+* [Riesgos 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos 1.1.pdf)
+ 
 ##Diseño de Interfaces
 
 * [Diseño de Interfaces 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Diseno%20de%20Interfaces.pdf)
+* [Diseño de Interfaces 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Diseno%20de%20Interfaces%201.1.pdf)
 
 ##Resumen Diario de Trabajo
 
