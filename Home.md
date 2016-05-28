@@ -6,7 +6,6 @@
 
 ##SRS
 
-* [SRS 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/ISII-Std830-SRS.pdf)
 * [SRS 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/ISII-Std830-SRS1.1.pdf)
 
 ##Entrevistas
@@ -30,13 +29,11 @@
 
 ##Riesgos
 
-* [Riesgos 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos.pdf)
-* [Riesgos 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos%201.1.pdf)
+* [Riesgos](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Riesgos%201.1.pdf)
  
 ##Diseño de Interfaces
 
-* [Diseño de Interfaces 1.0](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Diseno%20de%20Interfaces.pdf)
-* [Diseño de Interfaces 1.1](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Diseno%20de%20Interfaces%201.1.pdf)
+* [Diseño de Interfaces](https://github.com/parinisantiago/grupo3ing2/blob/master/documentos/Diseno%20de%20Interfaces%201.1.pdf)
 
 ##Resumen Diario de Trabajo
 
