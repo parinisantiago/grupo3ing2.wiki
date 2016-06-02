@@ -2,8 +2,7 @@
 ![alt text](http://i.imgur.com/On2Jc2f.png "G3")
 
 ##Scrum Master
-* Sprint 1: Costa Lucas Andres
-**Daily Meeting 23/05/2016
+* [Sprint 1: Costa Lucas Andres](https://github.com/parinisantiago/grupo3ing2/wiki/Daily-Meetings#1-sprint-1----scrum-master-costa-lucas-andres)
 
 ##SRS
 
