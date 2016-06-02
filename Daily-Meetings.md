@@ -56,9 +56,25 @@ Costa Lucas Andres
 Armendariz Leonardo Nicolas
 * **Que se hizo:** Hacer borrado logico de tipos de hospedajes como nos dijeron en la reunion del viernes 27
 * **Que vas a hacer:** Corregir errores que surgen a partir de las ultimas modificaciones, mas que nada de validacion o consultas  y ver de empezar a hacer la pagina de detalles de couch.
-* **Que problemas tuviste:** Algunos p
+* **Que problemas tuviste:** N/A
 
 Parini Santiago Eugenio
 * **Que se hizo:** N/A
 * **Que vas a hacer:** Comenzar a trabajar en el detalle de un couch ayudando a Leonardo.
+* **Que problemas tuviste:** N/A
+
+###31/05/2016
+Costa Lucas Andres
+* **Que se hizo:** Modificar el recuperar contraseña y el validar tarjeta con los consejos que nos dieron en la reunión del viernes 27
+* **Que vas a hacer:** Terminar la validación de tarjeta nueva y ayudar con el CSS de la pagina de detalle de couch, en especial el mostrador de las fotos.
+* **Que problemas tuviste:** Antes hubiera tenido problemas con las consultas a la base de datos pero ahora el validar tarjeta esta totalmente simulado.
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Corregir errores que surgen a partir de las ultimas modificaciones, mas que nada de validación o consultas  y ver de empezar a hacer la pagina de detalles de couch.
+* **Que vas a hacer:** Corregir los botones de cancelar para que lleven a la pagina correcta y tambien agregar restricciones de longitud de caracteres en campos donde se pueda agregar texto.
+* **Que problemas tuviste:** N/A
+
+Parini Santiago Eugenio
+* **Que se hizo:** Comenzar a trabajar en el detalle de un couch ayudando a Leonardo.
+* **Que vas a hacer:** Terminar con el detalle de couch y mejorar el CSS del mismo para que se muestren bien las fotos.
 * **Que problemas tuviste:** N/A
