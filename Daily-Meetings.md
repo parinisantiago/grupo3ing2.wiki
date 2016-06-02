@@ -30,3 +30,19 @@ Parini Santiago Eugenio
 * **Que se hizo:** No pudo trabajar por hacer otras cosas de otras materias
 * **Que vas a hacer:** Ayudar a los demás con las validaciones y consultas
 * **Que problemas tuviste:** N/A
+
+###28/05/2016
+Costa Lucas Andres
+* **Que se hizo:** Seguir con el Eliminar tipo y agregar la funcion de recuperar contraseña. Tambien se hicieron algunas mejoras al modificar tipo de hospedaje.
+* **Que vas a hacer:** N/A
+* **Que problemas tuviste:** N/A
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Se termino el listado de couchs.
+* **Que vas a hacer:** Hacer borrado logico de tipos de hospedajes como nos dijeron en la reunion del viernes 27
+* **Que problemas tuviste:** N/A
+
+Parini Santiago Eugenio
+* **Que se hizo:** Casi todas las validaciones y consultas funcionan bien.
+* **Que vas a hacer:** N/A
+* **Que problemas tuviste:** N/A
