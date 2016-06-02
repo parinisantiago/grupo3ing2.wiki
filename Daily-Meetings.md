@@ -46,3 +46,19 @@ Parini Santiago Eugenio
 * **Que se hizo:** Casi todas las validaciones y consultas funcionan bien.
 * **Que vas a hacer:** N/A
 * **Que problemas tuviste:** N/A
+
+###30/05/2016
+Costa Lucas Andres
+* **Que se hizo:** N/A
+* **Que vas a hacer:** Modificar el recuperar contraseña y el validar tarjeta con los consejos que nos dieron en la reunion del viernes 27
+* **Que problemas tuviste:** N/A
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Hacer borrado logico de tipos de hospedajes como nos dijeron en la reunion del viernes 27
+* **Que vas a hacer:** Corregir errores que surgen a partir de las ultimas modificaciones, mas que nada de validacion o consultas  y ver de empezar a hacer la pagina de detalles de couch.
+* **Que problemas tuviste:** Algunos p
+
+Parini Santiago Eugenio
+* **Que se hizo:** N/A
+* **Que vas a hacer:** Comenzar a trabajar en el detalle de un couch ayudando a Leonardo.
+* **Que problemas tuviste:** N/A
