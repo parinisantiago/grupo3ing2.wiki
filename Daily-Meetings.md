@@ -14,3 +14,19 @@ Parini Santiago Eugenio
 * **Que se hizo:** Hacer la estructura inicial de la pagina y el agregar y modificar usuarios
 * **Que vas a hacer:** Hoy no voy a poder hacer nada por otras materias.
 * **Que problemas tuviste:** El modificar usuario tiene problemas a la hora de modificar correctamente y validar, pero la pagina donde se modifican los datos ya esta hecha.
+
+###24/05/2016
+Costa Lucas Andres
+* **Que se hizo:** Agregar, modificar y eliminar tipos de hospedaje por parte del administrador.
+* **Que vas a hacer:** Seguir con el Eliminar tipo y agregar la funcion de recuperar contraseña.
+* **Que problemas tuviste:** Problemas mas que nada a la hora de hacer las validaciones y consultas con la BDD
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Empezar a ver el listado de couchs
+* **Que vas a hacer:** Seguir trabajando con el listado de couchs
+* **Que problemas tuviste:** Todavía no sabemos muy bien como manejar si se borra un tipo de hospedaje que hacer con los couch listados y que imagen mostrar al ser premium
+
+Parini Santiago Eugenio
+* **Que se hizo:** No pudo trabajar por hacer otras cosas de otras materias
+* **Que vas a hacer:** Ayudar a los demás con las validaciones y consultas
+* **Que problemas tuviste:** N/A
