@@ -78,3 +78,19 @@ Parini Santiago Eugenio
 * **Que se hizo:** Comenzar a trabajar en el detalle de un couch ayudando a Leonardo.
 * **Que vas a hacer:** Terminar con el detalle de couch y mejorar el CSS del mismo para que se muestren bien las fotos.
 * **Que problemas tuviste:** N/A
+
+###1/06/2016
+Costa Lucas Andres
+* **Que se hizo:** Terminar la validación de tarjeta nueva y ayudar con el CSS de la pagina de detalle de couch, en especial el mostrador de las fotos.
+* **Que vas a hacer:** Trabajar junto con Leonardo via compartir pantalla de Skype corrigiendo ultimos errores y haciendo varios tests para asegurarse de que todo funcione.
+* **Que problemas tuviste:** El CSS del mostrador de fotos del detalle de couch no funcionaba como queriamos pero al final pudimos solucionarlo leyendo la documentación de Bootstrap.
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Corregir los botones de cancelar para que lleven a la pagina correcta y tambien agregar restricciones de longitud de caracteres en campos donde se pueda agregar texto.
+* **Que vas a hacer:** Trabajar junto con Lucas via compartir pantalla de Skype corrigiendo ultimos errores y haciendo varios tests para asegurarse de que todo funcione.
+* **Que problemas tuviste:** N/A
+
+Parini Santiago Eugenio
+* **Que se hizo:** Terminar con el detalle de couch y mejorar el CSS del mismo para que se muestren bien las fotos.
+* **Que vas a hacer:** Mejorar el CSS de diferentes secciones de la pagina y cambiar la forma de recuperar la contraseña. Tambien terminar el control por teclado del mostrador de fotos en el detalle de couch
+* **Que problemas tuviste:** El CSS del mostrador de fotos del detalle de couch no centraba correctamente las imagenes.
