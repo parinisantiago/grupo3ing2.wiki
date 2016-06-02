@@ -1,3 +1,4 @@
+##1. Sprint 1 --> Scrum Master: Costa Lucas Andres
 ###22/05/2016
 Costa Lucas Andres
 * Que se hizo:
