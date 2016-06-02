@@ -1,7 +1,7 @@
 ##1. Sprint 1 --> Scrum Master: Costa Lucas Andres
 ###23/05/2016
 Costa Lucas Andres
-* Que se hizo: Todavía no empece
+* **Que se hizo**: Todavía no empece
 * Que vas a hacer: Agregar, modificar y eliminar tipos de hospedaje por parte del administrador.
 * Que problemas tuviste: N/A
 
