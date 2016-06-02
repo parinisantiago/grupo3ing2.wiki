@@ -3,6 +3,7 @@
 
 ##Scrum Master
 * Sprint 1: Costa Lucas Andres
+**Daily Meeting 23/05/2016
 
 ##SRS
 
