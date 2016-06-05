@@ -3,7 +3,7 @@
 
 ##Scrum Master
 * [Sprint 1: Costa Lucas Andres](https://github.com/parinisantiago/grupo3ing2/wiki/Daily-Meetings#1-sprint-1----scrum-master-costa-lucas-andres)
-* [Sprint 2: Armendáriz Leonardo Nicolás]()
+* [Sprint 2: Armendáriz Leonardo Nicolás](https://github.com/parinisantiago/grupo3ing2/wiki/Daily-Meetings-2)
 
 ##SRS
 
