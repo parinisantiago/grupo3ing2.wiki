@@ -1,5 +1,5 @@
 ##1. Sprint 2 --> Scrum Master: Armendáriz Leonardo Nicolás
-###00/000/2016
+###00/00/2016
 Costa Lucas Andres
 * **Que se hizo:** 
 * **Que vas a hacer:** 
