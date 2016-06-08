@@ -9,7 +9,7 @@ Costa Lucas Andres
 Armendariz Leonardo Nicolas
 * **Que se hizo:** Comencé a trabajar con las búsquedas de couchs.
 * **Que vas a hacer:** La parte de solicitud de reservas.
-* **Que problemas tuviste:** Tuve problemas en el listbox de tipo en el formulario de búsqueda personalizada porque cuando quería mantener los textos de los campos de búsquedaa entre cada vez que se cliqueaba en buscar se me duplicaban dentro del listado pero lo pude solucionar.
+* **Que problemas tuviste:** Tuve problemas en el listbox de tipo en el formulario de búsqueda personalizada porque cuando quería mantener los textos de los campos de búsqueda entre cada vez que se cliqueaba en buscar se me duplicaban dentro del listado pero lo pude solucionar.
 
 Parini Santiago Eugenio
 * **Que se hizo:** Comencé con el alta de couchs
