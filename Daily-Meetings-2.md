@@ -14,7 +14,7 @@ Armendariz Leonardo Nicolas
 Parini Santiago Eugenio
 * **Que se hizo:** Terminé la historia de usuario agregar couch
 * **Que vas a hacer:** El comentar couch y ver si me quedo algo pendiente en el alta. Podria mejorar un poco el css pero primero quiero tener toda la funcionalidad lista-
-* **Que problemas tuviste:** Se en complicó subir múltiples imagenes y validarlas pero lo solucione. 
+* **Que problemas tuviste:** Se me complicó subir múltiples imagenes y validarlas pero lo solucioné. 
 
 
 ###08/06/2016
