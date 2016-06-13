@@ -1,5 +1,22 @@
 
 ##1. Sprint 2 --> Scrum Master: Armendáriz Leonardo Nicolás
+###13/06/2016
+Costa Lucas Andres
+* **Que se hizo:** Terminé las historias de usuario publicar, despublicar y eliminar couchs.
+* **Que vas a hacer:** Voy a hacer el modificar couch.
+* **Que problemas tuviste:** Los únicos inconvenientes que me surgieron fueron los que expliqué en la daily meeting anterior, con el botón despublicar para que se ponga en disabled cuando se selecciona un couch que esta despublicado y lo pude solucionar.
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Hice toda la parte de solicitud de reservas y además que el dueño del couch pueda aceptar o rechazar una reserva.
+* **Que vas a hacer:** Terminar detalles que el cliente nos solicitó en la última reunion como mostrar criterios de búsqueda establecidos cuando se generan resultados, poner un botón para limpiar los campos en cada búsqueda al lado del botón "Buscar" y que aparezca una estrella al lado del nombre en la navbar cuando un usuario es premium.
+* **Que problemas tuviste:** Me surgió la duda de cuál va a ser el "evento" que establezca las reservas solicitadas como "vencidas", finalmente decidimos que sea al momento de que el dueño del couch liste las reservas que tiene en espera.
+
+Parini Santiago Eugenio
+* **Que se hizo:** Terminé la historia de usuario agregar couch
+* **Que vas a hacer:** El comentar couch y ver si me quedo algo pendiente en el alta. Podria mejorar un poco el css pero primero quiero tener toda la funcionalidad lista-
+* **Que problemas tuviste:** Se en complicó subir múltiples imagenes y validarlas pero lo solucione. 
+
+
 ###08/06/2016
 Costa Lucas Andres
 * **Que se hizo:** Estuve trabajando en el listado y la baja de "mis couchs"
