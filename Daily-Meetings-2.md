@@ -1,5 +1,22 @@
 
 ##1. Sprint 2 --> Scrum Master: Armendáriz Leonardo Nicolás
+###19/06/2016
+Costa Lucas Andres
+* **Que se hizo:** Estuve haciendo la parte de modificar couch.
+* **Que vas a hacer:** Reveer todo lo que hicimos hasta ahora antes de la demo.
+* **Que problemas tuviste:** Sobre como hacer para cuando vas a modificar el couch, cómo eliminar las fotos que ya están y agregar nuevas.
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Hice lo que nos pidió el cliente en la reunión anterior como mostrar criterios de búsqueda, agregar el botón limpiar en la búsqueda personalizada.
+* **Que vas a hacer:** Reveer todo lo que hicimos hasta ahora antes de la demo.
+* **Que problemas tuviste:** Al mostrar criterios de búsqueda me salían errores de undefined index cuando quería hacer echo de los campos que se dejan en blanco en la búsqueda, pero los pude solucionar preguntando por isset().
+
+Parini Santiago Eugenio
+* **Que se hizo:** Hice toda la parte de puntuar couch y realizar preguntas por un couch
+* **Que vas a hacer:** Reveer todo lo que hicimos hasta ahora antes de la demo.
+* **Que problemas tuviste:** Al momento de hacer el puntuar couch no sabía en qué estado quedaba una reserva cuando ya alguien se había hospedado, lo consulté con mis compañeros de grupo y pude avanzar en lo que estaba haciendo.
+
+
 ###13/06/2016
 Costa Lucas Andres
 * **Que se hizo:** Terminé las historias de usuario publicar, despublicar y eliminar couchs.
