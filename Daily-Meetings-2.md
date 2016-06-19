@@ -13,7 +13,7 @@ Armendariz Leonardo Nicolas
 
 Parini Santiago Eugenio
 * **Que se hizo:** Hice toda la parte de puntuar couch y realizar preguntas por un couch
-* **Que vas a hacer:** Reveer todo lo que hicimos hasta ahora antes de la demo.
+* **Que vas a hacer:** Me falta la hu de puntuar usuario por parte del dueño del couch y reveer todo lo que hicimos hasta ahora antes de la demo.
 * **Que problemas tuviste:** Al momento de hacer el puntuar couch no sabía en qué estado quedaba una reserva cuando ya alguien se había hospedado, lo consulté con mis compañeros de grupo y pude avanzar en lo que estaba haciendo.
 
 
