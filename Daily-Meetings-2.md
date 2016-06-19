@@ -3,7 +3,7 @@
 ###19/06/2016
 Costa Lucas Andres
 * **Que se hizo:** Estuve haciendo la parte de modificar couch.
-* **Que vas a hacer:** Reveer todo lo que hicimos hasta ahora antes de la demo.
+* **Que vas a hacer:** Terminar con el modificar couch (la parte de modificar las fotos) y reveer todo lo que hicimos hasta ahora antes de la demo.
 * **Que problemas tuviste:** Sobre como hacer para cuando vas a modificar el couch, cómo eliminar las fotos que ya están y agregar nuevas.
 
 Armendariz Leonardo Nicolas
