@@ -1,1 +1,17 @@
-sad
+
+##1. Sprint 3 --> Scrum Master: Parini Santiago Eugenio
+###30/06/2016
+Costa Lucas Andres
+* **Que se hizo:** Estuve haciendo la parte de buscar usuario y que se listen.
+* **Que vas a hacer:** Seguir con el buscar usuario, para que quede todo en un mismo lugar.
+* **Que problemas tuviste:** Problemas con el html a la hora de listar los usuarios.
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Estuve trabajando con el listado de mis reservas para los usuarios comunes y el listado de reservas aceptadas y finalizadas para los administradores.
+* **Que vas a hacer:** Continuar con el validar fechas para terminar los listados.
+* **Que problemas tuviste:** Tengo un problema al validar fechas, ya que se me recarga la página y no se llega a ver el mensaje de validación.
+
+Parini Santiago Eugenio
+* **Que se hizo:** Estuve trabajando con el ver perfil usuario
+* **Que vas a hacer:** Terminar el ver perfil de usuario y continuar con el resto de HU.
+* **Que problemas tuviste:** Tuve dificultad para darle un buen estilo a la forma en que se ve el perfil de cada usuario.
