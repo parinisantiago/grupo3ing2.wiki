@@ -15,3 +15,19 @@ Parini Santiago Eugenio
 * **Que se hizo:** Estuve trabajando con el ver perfil usuario
 * **Que vas a hacer:** Terminar el ver perfil de usuario y continuar con el resto de HU.
 * **Que problemas tuviste:** Tuve dificultad para darle un buen estilo a la forma en que se ve el perfil de cada usuario.
+
+###04/07/2016
+Costa Lucas Andres
+* **Que se hizo:** No pude avanzar, estuve estudiando para el teórico de la materia.
+* **Que vas a hacer: Terminar el buscar usuario y ver y eliminar couch** .
+* **Que problemas tuviste:** Problemas con el html a la hora de listar los usuarios.
+
+Armendariz Leonardo Nicolas
+* **Que se hizo:** Estuve trabajando con el listado de mis reservas para los usuarios comunes y el listado de reservas aceptadas y finalizadas para los administradores.
+* **Que vas a hacer:** No tengo más historias que realizar, puedo seguir con la lógica de eliminar un couch  como esto afecta a resto del sistema
+* **Que problemas tuviste:** No hubo inconvenientes 
+
+Parini Santiago Eugenio
+* **Que se hizo:** No pude avanzar, estuve estudiando para el teórico de la materia.
+* **Que vas a hacer:** visualizar el listado de hospedajes en los que se alojó un usuario
+* **Que problemas tuviste:** No hubo inconvenientes.
