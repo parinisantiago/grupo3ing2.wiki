@@ -36,7 +36,8 @@ Parini Santiago Eugenio
 Costa Lucas Andrés
 * **Que se hizo:** Terminé la hu listar ganancias, eliminar detalle por parte del administrador y eliminar usuario también por parte del administrador
 * **Que vas a hacer:** Ya terminé todo lo que tenía asignado
-* **Que problemas tuviste:** No hubo problemas más allá de pensar la lógico al eliminar un usuario
+* **Que problemas tuviste:** No hubo problemas más allá de pensar la lógico al eliminar un usuario.
+
 Armendariz Leonardo Nicolás
 * **Que se hizo:** Le di estilo a los informes del estado de cada couch que se lista, apareciendo despublicado en naranja y eliminado en rojo.
 * **Que vas a hacer:** Ya termine todo lo que tenía asignado.
