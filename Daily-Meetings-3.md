@@ -41,9 +41,9 @@ Costa Lucas Andrés
 Armendariz Leonardo Nicolás
 * **Que se hizo:** Le di estilo a los informes del estado de cada couch que se lista, apareciendo despublicado en naranja y eliminado en rojo.
 * **Que vas a hacer:** Ya termine todo lo que tenía asignado.
-* **Que problemas tuviste:** NO hubo mayores inconvenientes
+* **Que problemas tuviste:** No hubo mayores inconvenientes
 
 Parini Santiago Eugenio
 * **Que se hizo:** Terminé la hu ver listado de lugares donde se hospedó un usuario
 * **Que vas a hacer:** Ya termine todo lo que tenía asignado
-* **Que problemas tuviste:** Nu hubo mayores inconvenientes
+* **Que problemas tuviste:** No hubo mayores inconvenientes
